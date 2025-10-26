@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StyleHub - Fashion Forward | Online Shopping for Men, Women & Kids</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="ajio-logo">
+                <span>StyleHub</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div class="top-bar-left">
+                    <span>Free shipping on orders above ₹999</span>
+                </div>
+                <div class="top-bar-right">
+                    <a href="#">Track Order</a>
+                    <a href="#">Store Locator</a>
+                    <a href="#">Customer Care</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <div class="logo">
+                    <a href="#">
+                        <span class="logo-text">StyleHub</span>
+                    </a>
+                </div>
+
+                <!-- Search Bar -->
+                <div class="search-container">
+                    <div class="search-box">
+                        <input type="text" placeholder="Search for products, brands and more" id="main-search">
+                        <button class="search-btn">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </div>
+                    <div class="search-suggestions" id="search-suggestions">
+                        <!-- Suggestions will be populated by JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Header Actions -->
+                <div class="header-actions">
+                    <div class="action-item">
+                        <a href="#" class="action-link">
+                            <i class="fas fa-user"></i>
+                            <span>Login</span>
+                        </a>
+                    </div>
+                    <div class="action-item">
+                        <a href="#" class="action-link">
+                            <i class="fas fa-heart"></i>
+                            <span>Wishlist</span>
+                            <span class="badge" id="wishlist-count">0</span>
+                        </a>
+                    </div>
+                    <div class="action-item">
+                        <a href="#" class="action-link" id="cart-toggle">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span>Bag</span>
+                            <span class="badge" id="cart-count">0</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="container">
+            <div class="nav-content">
+                <div class="nav-categories">
+                    <button class="category-toggle" id="category-toggle">
+                        <i class="fas fa-bars"></i>
+                        <span>Categories</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="category-dropdown" id="category-dropdown">
+                        <div class="category-grid">
+                            <div class="category-section">
+                                <h3>Women</h3>
+                                <ul>
+                                    <li><a href="#">Dresses</a></li>
+                                    <li><a href="#">Tops & T-Shirts</a></li>
+                                    <li><a href="#">Jeans</a></li>
+                                    <li><a href="#">Kurtas</a></li>
+                                    <li><a href="#">Sarees</a></li>
+                                    <li><a href="#">Shoes</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-section">
+                                <h3>Men</h3>
+                                <ul>
+                                    <li><a href="#">Shirts</a></li>
+                                    <li><a href="#">T-Shirts</a></li>
+                                    <li><a href="#">Jeans</a></li>
+                                    <li><a href="#">Kurtas</a></li>
+                                    <li><a href="#">Shoes</a></li>
+                                    <li><a href="#">Accessories</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-section">
+                                <h3>Kids</h3>
+                                <ul>
+                                    <li><a href="#">Boys Clothing</a></li>
+                                    <li><a href="#">Girls Clothing</a></li>
+                                    <li><a href="#">Kids Shoes</a></li>
+                                    <li><a href="#">Baby Care</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="nav-links">
+                    <a href="#" class="nav-link">Women</a>
+                    <a href="#" class="nav-link">Men</a>
+                    <a href="#" class="nav-link">Kids</a>
+                    <a href="#" class="nav-link">Home & Living</a>
+                    <a href="#" class="nav-link">Beauty</a>
+                    <a href="#" class="nav-link sale-link">Sale</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <section class="hero-banner">
+        <div class="hero-slider">
+            <div class="hero-slide active">
+                <div class="slide-image">
+                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200&h=400&fit=crop" alt="Fashion Sale">
+                </div>
+                <div class="slide-content">
+                    <div class="container">
+                        <div class="slide-text">
+                            <h1>Summer Collection 2024</h1>
+                            <p>Up to 70% off on selected items</p>
+                            <button class="cta-btn">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide">
+                <div class="slide-image">
+                    <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=1200&h=400&fit=crop" alt="New Arrivals">
+                </div>
+                <div class="slide-content">
+                    <div class="container">
+                        <div class="slide-text">
+                            <h1>New Arrivals</h1>
+                            <p>Fresh styles for the season</p>
+                            <button class="cta-btn">Explore</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-controls">
+            <button class="prev-btn" id="prev-slide">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="next-btn" id="next-slide">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+        <div class="hero-indicators">
+            <span class="indicator active" data-slide="0"></span>
+            <span class="indicator" data-slide="1"></span>
+        </div>
+    </section>
+
+    <!-- Quick Categories -->
+    <section class="quick-categories" id="categories">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="gradient-text">Shop by Category</h2>
+                <p>Discover amazing fashion for everyone</p>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card stagger-item" data-category="women" onclick="navigateToCategory('women')">
+                    <div class="category-image">
+                        <img src="https://img.freepik.com/free-photo/two-young-beautiful-smiling-hipster-female-trendy-white-sweater-coat_158538-16931.jpg?semt=ais_hybrid&w=740&q=80" alt="Women">
+                        <div class="category-overlay">
+                            <div class="category-stats">
+                                <span class="stat-number">500+</span>
+                                <span class="stat-label">Products</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="category-content">
+                        <h3>Women</h3>
+                        <p>Dresses, Tops, Jeans & More</p>
+                        <div class="category-tags">
+                            <span class="tag">New Arrivals</span>
+                            <span class="tag">Sale</span>
+                        </div>
+                        <button class="category-btn">
+                            <span>Shop Now</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="category-card stagger-item" data-category="men" onclick="navigateToCategory('men')">
+                    <div class="category-image">
+                        <img src="https://cdn.pixelbin.io/v2/falling-surf-7c8bb8/original/webflow-team/Reliance_Trends/images/Mens_Casual_Categories_Image_adapts_SS25-02.png" alt="Men">
+                        <div class="category-overlay">
+                            <div class="category-stats">
+                                <span class="stat-number">300+</span>
+                                <span class="stat-label">Products</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="category-content">
+                        <h3>Men</h3>
+                        <p>Shirts, Jeans, Suits & More</p>
+                        <div class="category-tags">
+                            <span class="tag">Trending</span>
+                            <span class="tag">Premium</span>
+                        </div>
+                        <button class="category-btn">
+                            <span>Shop Now</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="category-card stagger-item" data-category="kids" onclick="navigateToCategory('kids')">
+                    <div class="category-image">
+                        <img src="https://www.shutterstock.com/image-photo/bright-summer-children-group-joyful-260nw-697636888.jpg" alt="Kids">
+                        <div class="category-overlay">
+                            <div class="category-stats">
+                                <span class="stat-number">200+</span>
+                                <span class="stat-label">Products</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="category-content">
+                        <h3>Kids</h3>
+                        <p>Boys, Girls & Baby Clothing</p>
+                        <div class="category-tags">
+                            <span class="tag">Fun</span>
+                            <span class="tag">Comfortable</span>
+                        </div>
+                        <button class="category-btn">
+                            <span>Shop Now</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="category-card stagger-item" data-category="accessories" onclick="navigateToCategory('accessories')">
+                    <div class="category-image">
+                        <img src="https://media.istockphoto.com/id/531786318/photo/top-view-of-female-fashion-accessories.jpg?s=612x612&w=0&k=20&c=kA9wOhgfDQiz7RO6GoEztqlPNGaTxZyFwf14991aMM0=" alt="Accessories">
+                        <div class="category-overlay">
+                            <div class="category-stats">
+                                <span class="stat-number">150+</span>
+                                <span class="stat-label">Products</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="category-content">
+                        <h3>Accessories</h3>
+                        <p>Bags, Shoes, Jewelry & More</p>
+                        <div class="category-tags">
+                            <span class="tag">Luxury</span>
+                            <span class="tag">Style</span>
+                        </div>
+                        <button class="category-btn">
+                            <span>Shop Now</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Women Section -->
+    <section class="category-section" id="women">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="gradient-text">Women's Fashion</h2>
+                <p>Discover the latest trends in women's clothing</p>
+            </div>
+            <div class="products-grid" id="women-products">
+                <!-- Women's products will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Men Section -->
+    <section class="category-section" id="men">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="gradient-text">Men's Fashion</h2>
+                <p>Stylish clothing for the modern man</p>
+            </div>
+            <div class="products-grid" id="men-products">
+                <!-- Men's products will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Kids Section -->
+    <section class="category-section" id="kids">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="gradient-text">Kids Fashion</h2>
+                <p>Fun and comfortable clothing for children</p>
+            </div>
+            <div class="products-grid" id="kids-products">
+                <!-- Kids' products will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Accessories Section -->
+    <section class="category-section" id="accessories">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="gradient-text">Accessories</h2>
+                <p>Complete your look with our accessories</p>
+            </div>
+            <div class="products-grid" id="accessories-products">
+                <!-- Accessories will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products" id="featured">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="gradient-text">Trending Now</h2>
+                <div class="view-all">
+                    <a href="#">View All</a>
+                </div>
+            </div>
+            
+            <div class="products-filter">
+                <div class="filter-tabs">
+                    <button class="filter-tab active" data-filter="all">All</button>
+                    <button class="filter-tab" data-filter="women">Women</button>
+                    <button class="filter-tab" data-filter="men">Men</button>
+                    <button class="filter-tab" data-filter="kids">Kids</button>
+                </div>
+                <div class="sort-options">
+                    <select id="sort-select">
+                        <option value="popularity">Sort by Popularity</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="newest">Newest First</option>
+                        <option value="rating">Customer Rating</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be populated by JavaScript -->
+            </div>
+
+            <div class="load-more-section">
+                <button class="load-more-btn" id="load-more-btn">Load More Products</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands Section -->
+    <section class="brands-section">
+        <div class="container">
+            <h2>Shop by Brand</h2>
+            <div class="brands-grid">
+                <div class="brand-item">
+                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=200&h=100&fit=crop" alt="Brand 1">
+                </div>
+                <div class="brand-item">
+                    <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=200&h=100&fit=crop" alt="Brand 2">
+                </div>
+                <div class="brand-item">
+                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=200&h=100&fit=crop" alt="Brand 3">
+                </div>
+                <div class="brand-item">
+                    <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=200&h=100&fit=crop" alt="Brand 4">
+                </div>
+                <div class="brand-item">
+                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=200&h=100&fit=crop" alt="Brand 5">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text slide-in-left">
+                    <h2 class="gradient-text">Stay Updated</h2>
+                    <p>Subscribe to our newsletter and get 10% off your first order</p>
+                </div>
+                <div class="newsletter-form slide-in-right">
+                    <input type="email" placeholder="Enter your email address" id="newsletter-email">
+                    <button class="subscribe-btn glow" id="subscribe-btn">Subscribe</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Customer Service</h3>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Track Your Order</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>About Us</h3>
+                    <ul>
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Investor Relations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Shop</h3>
+                    <ul>
+                        <li><a href="#">Women</a></li>
+                        <li><a href="#">Men</a></li>
+                        <li><a href="#">Kids</a></li>
+                        <li><a href="#">Accessories</a></li>
+                        <li><a href="#">Sale</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    <div class="download-app">
+                        <h4>Download Our App</h4>
+                        <div class="app-links">
+                            <a href="#" class="app-link">
+                                <img src="https://via.placeholder.com/120x40/000000/FFFFFF?text=App+Store" alt="App Store">
+                            </a>
+                            <a href="#" class="app-link">
+                                <img src="https://via.placeholder.com/120x40/000000/FFFFFF?text=Google+Play" alt="Google Play">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <div class="copyright">
+                        <p>&copy; 2024 StyleHub. All rights reserved.</p>
+                    </div>
+                    <div class="footer-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Shopping Bag</h3>
+            <button class="close-cart" id="close-cart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be populated by JavaScript -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-summary">
+                <div class="cart-total">
+                    <span>Total: ₹<span id="cart-total">0</span></span>
+                </div>
+                <button class="checkout-btn" id="checkout-btn">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Quick View Modal -->
+    <div class="product-modal" id="product-modal">
+        <div class="modal-overlay" id="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="close-modal" id="close-modal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body" id="modal-body">
+                <!-- Product details will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Wishlist Sidebar -->
+    <div class="wishlist-sidebar" id="wishlist-sidebar">
+        <div class="wishlist-header">
+            <h3>My Wishlist</h3>
+            <button class="close-wishlist" id="close-wishlist">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="wishlist-items" id="wishlist-items">
+            <!-- Wishlist items will be populated by JavaScript -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
